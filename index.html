@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetflixClone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">NETFLIXCLONE</h1>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h2 id="heroTitle">Loading...</h2>
+      <p id="heroOverview"></p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary">▶ Play</button>
+        <button class="btn btn-secondary">More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="row" data-endpoint="trending" data-title="Trending Now"></div>
+    <div class="row" data-endpoint="top_rated" data-title="Top Rated"></div>
+    <div class="row" data-endpoint="popular" data-title="Popular"></div>
+  </main>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <span class="modal-close" id="modalClose">&times;</span>
+      <img id="modalImg" src="" alt="" />
+      <h2 id="modalTitle"></h2>
+      <p id="modalOverview"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Fan-made clone for learning purposes only. Not affiliated with Netflix.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
